@@ -5,3 +5,7 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 ## Chamado de Elevador por Botão Externo
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/atv-elevador.drawio.png)
+
+## Resposta a Emergências de Incêndio
+
+![](https://github.com/NeonBrasil/Soft/blob/main/atv-emergencia.drawio.png)
