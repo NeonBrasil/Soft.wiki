@@ -1,1 +1,3 @@
-d
+Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo de trabalho ou o comportamento de um sistema, representando o sequenciamento de atividades e decisões ao longo de um processo. Eles ajudam a visualizar como ações se conectam, permitindo a identificação de paralelismo, decisões e ramificações dentro do fluxo de execução. Usados para descrever processos de negócios, casos de uso ou algoritmos, os diagramas de atividades facilitam a compreensão de fluxos complexos e são valiosos tanto para análise quanto para comunicação entre equipes.
+
+---
