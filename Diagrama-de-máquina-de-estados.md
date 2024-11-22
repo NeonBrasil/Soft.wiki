@@ -1,5 +1,7 @@
 O diagrama de estados é derivado do diagrama de classes para representar o comportamento dinâmico de um objeto ao longo de seu ciclo de vida. Enquanto o diagrama de classes descreve a estrutura estática do sistema, o diagrama de estados foca nas transições entre estados de um objeto em resposta a eventos. Ele é usado para detalhar o comportamento interno de classes com ciclos de vida mais complexos, complementando a visão estrutural com uma perspectiva comportamental, especialmente útil para sistemas que dependem de mudanças de estado.
+
 -----
+
 <details>
   <summary>Diagrama de Classes</summary>
 
