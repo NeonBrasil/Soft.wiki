@@ -17,3 +17,7 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 ## Controle de Acesso por Reconhecimento Facial para Andares VIP
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/atv-reconhecimento.drawio.png)
+
+## Exibição de Informações de Login
+
+![](https://github.com/NeonBrasil/Soft/blob/main/atv-login.drawio.png)
