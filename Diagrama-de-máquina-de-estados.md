@@ -5,7 +5,7 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 <details>
   <summary>Diagrama de Classes</summary>
 
- ![](https://github.com/NeonBrasil/Soft/wiki/Diagrama-de-classes)
+ ![](https://github.com/NeonBrasil/Soft/blob/main/WhatsApp%20Image%202024-11-21%20at%2022.19.48%20(1).jpeg)
 
 </details>
 
