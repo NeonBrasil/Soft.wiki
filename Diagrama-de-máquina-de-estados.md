@@ -12,3 +12,7 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 ## Sensor de Peso
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/sensor-peso.drawio%20(1).png)
+
+## Controle do Elevador
+
+![](https://github.com/NeonBrasil/Soft/blob/main/controle.drawio%20(1).png)
