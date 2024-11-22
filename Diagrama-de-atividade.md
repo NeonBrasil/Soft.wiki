@@ -13,3 +13,7 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 ## Monitoramento de Carga Máxima e Bloqueio
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/atv-carga.drawio.png)
+
+## Controle de Acesso por Reconhecimento Facial para Andares VIP
+
+![](https://github.com/NeonBrasil/Soft/blob/main/atv-reconhecimento.drawio.png)
