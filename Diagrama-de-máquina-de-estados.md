@@ -20,3 +20,7 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 ## Detector de Incendio
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/detector.drawio.png)
+
+## Elevador
+
+![](https://github.com/NeonBrasil/Soft/blob/main/elevador.drawio.png)
