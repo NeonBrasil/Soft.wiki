@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/fdb7544e-e35d-46dc-a437-d92468ed0658)
+![image](https://github.com/NeonBrasil/Soft/blob/main/WhatsApp%20Image%202024-11-21%20at%2022.19.48%20(1).jpeg)
