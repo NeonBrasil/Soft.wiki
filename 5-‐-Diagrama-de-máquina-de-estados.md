@@ -33,6 +33,10 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/botao.drawio.png)
 
+## Usuario Master
+
+![](https://github.com/NeonBrasil/Soft/blob/main/usuarios.drawio.png)
+
 ## Reconhecimento Facial
 
 ![](https://github.com/NeonBrasil/Soft/blob/main/facial.drawio.png)
