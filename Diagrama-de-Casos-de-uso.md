@@ -1,0 +1,1 @@
+![](https://github.com/NeonBrasil/Soft/blob/main/casos-uso.drawio.png)
